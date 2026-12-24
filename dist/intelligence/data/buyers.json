@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-24T09:23:35.447182+00:00",
+  "count": 15,
+  "items": [
+    {
+      "id": "buy_68ac414f15",
+      "name": "Ville de Toulouse",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_0fbf8b8f58",
+      "name": "Ville d'Issy-les-Moulineaux",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_9bbf8b9aeb",
+      "name": "Ville d'Antibes (06)",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_7a41db711b",
+      "name": "Junta de Gobierno del Ayuntamiento de Cádiz",
+      "country": "ESP",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_55d7120507",
+      "name": "Département de l'Isère",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_15fb13ef18",
+      "name": "Consejo de Gobierno Insular del Cabildo Insular de Tenerife",
+      "country": "ESP",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_13715d81f8",
+      "name": "AGENCIA DE VIVIENDA SOCIAL DE LA COMUNIDAD DE MADRID",
+      "country": "ESP",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_cc58dffda7",
+      "name": "Município de Almada",
+      "country": "PRT",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_5ab392996b",
+      "name": "CDC LES COTEAUX BORDELAIS",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_cf35ab3e19",
+      "name": "Toulouse Métropole",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_c696daaed1",
+      "name": "Agrupamento de Escolas Fernão do Pó, Bombarral",
+      "country": "PRT",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_96849e8dea",
+      "name": "Conseil Départemental des Landes",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_17847609ee",
+      "name": "Mairie de Cannes",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_fa9479cc46",
+      "name": "Ville de Bagneux",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "buy_c19dd18da5",
+      "name": "CENTRE HOSPITALIER UNIVERSITAIRE CAEN NORMANDIE",
+      "country": "FRA",
+      "sector": "Hospitality/Public",
+      "type": "public",
+      "source": "TED (EU)",
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24"
+    }
+  ],
+  "note": "Sample built from live TED EU public procurement data; unknown fields are null."
+}

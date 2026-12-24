@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-24T09:23:35.447182+00:00",
+  "count": 11,
+  "items": [
+    {
+      "id": "sup_5d272aa5cb",
+      "name": "BORDEAUX DEMOLITION SERVICE",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_3862f1f766",
+      "name": "JSD ENTREPRISE",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_452c8cde83",
+      "name": "SECMA BATIMENT",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_d6e6cba23c",
+      "name": "ON STAGE 31",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 2
+    },
+    {
+      "id": "sup_d4c0a3ae20",
+      "name": "EFEN-Hotelaria, S.A",
+      "country": "PRT",
+      "categories": [
+        "廚房設備",
+        "廚房設備"
+      ],
+      "source": "TED (EU)",
+      "awards_count": 2
+    },
+    {
+      "id": "sup_c8972c2e35",
+      "name": "PREMIERE PERFORMANCE INTERNATIONALE (PPI) SAS",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 3
+    },
+    {
+      "id": "sup_9f4890540b",
+      "name": "DTF - DESAMIANTAGE TERRITOIRE FRANCAIS",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_073a0c298f",
+      "name": "INVIVO",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_f5fa971b81",
+      "name": "LABASTERE 83",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_bd762ddc02",
+      "name": "ETABLISSEMENT ROUSSEL LOT 1 ET 2",
+      "country": "FRA",
+      "categories": [
+        "廚房設備",
+        "廚房設備"
+      ],
+      "source": "TED (EU)",
+      "awards_count": 2
+    },
+    {
+      "id": "sup_3ec4695940",
+      "name": "DIFRAMED",
+      "country": "FRA",
+      "categories": [
+        "酒店布草"
+      ],
+      "source": "TED (EU)",
+      "awards_count": 3
+    }
+  ],
+  "note": "Sample built from live TED EU public procurement data; unknown fields are null."
+}

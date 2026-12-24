@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-12-24T09:23:35.447182+00:00",
+  "count": 8,
+  "items": [
+    {
+      "id": "opp_ted_756473-2026",
+      "title": {
+        "en": "France – Sanitary ware – 26V0165DC - FOURNITURE, POSE ET EXPLOITATION DU PARC SANITAIRE DE LA VILLE DE TOULOUSE - HB/CM/EO",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_68ac414f15",
+      "country": "FRA",
+      "category": "衛浴",
+      "products": [
+        "衛浴",
+        "衛浴"
+      ],
+      "status": "open",
+      "deadline": null,
+      "published_at": "2026-11-02",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": {
+        "amount": 28500000,
+        "currency": "EUR"
+      },
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/756473-2026"
+      }
+    },
+    {
+      "id": "opp_ted_757113-2026",
+      "title": {
+        "en": "France – Heat pumps – Fourniture et pose d’équipements d’adaptation thermique dans les établissements recevant du public",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_0fbf8b8f58",
+      "country": "FRA",
+      "category": "其他",
+      "products": [],
+      "status": "open",
+      "deadline": "2026-11-16+02:00",
+      "published_at": "2026-11-02",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": null,
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/757113-2026"
+      }
+    },
+    {
+      "id": "opp_ted_760304-2026",
+      "title": {
+        "en": "France – Crockery – Acquisition de vaisselle et articles pour la cuisine et la table",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_9bbf8b9aeb",
+      "country": "FRA",
+      "category": "其他",
+      "products": [],
+      "status": "open",
+      "deadline": "2026-11-02+01:00",
+      "published_at": "2026-11-02",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": {
+        "amount": 126000,
+        "currency": "EUR"
+      },
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/760304-2026"
+      }
+    },
+    {
+      "id": "opp_ted_761015-2026",
+      "title": {
+        "en": "France – Heat pumps – Fourniture et pose d’équipements d’adaptation thermique dans les établissements recevant du public",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_0fbf8b8f58",
+      "country": "FRA",
+      "category": "其他",
+      "products": [],
+      "status": "open",
+      "deadline": "2026-11-16+02:00",
+      "published_at": "2026-11-03",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": null,
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/761015-2026"
+      }
+    },
+    {
+      "id": "opp_ted_765642-2026",
+      "title": {
+        "en": "Spain – Urinals – Suministro, en régimen de alquiler, de w.c. portátiles y módulos aseos para el uso público en carnaval, semana santa, mercadillos y diversas fiestas de la ciudad.",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_7a41db711b",
+      "country": "ESP",
+      "category": "其他",
+      "products": [],
+      "status": "open",
+      "deadline": "2026-12-04+01:00",
+      "published_at": "2026-11-04",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": {
+        "amount": 972737.04,
+        "currency": "EUR"
+      },
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/765642-2026"
+      }
+    },
+    {
+      "id": "opp_ted_768123-2026",
+      "title": {
+        "en": "France – Miscellaneous equipment – Accord cadre d'achat de matériels et prestations associées dans le cadre du groupement d'achat constitué entre le Département de l'Isère et les Etablissements publics locaux d'Enseignement de l'Isère",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_55d7120507",
+      "country": "FRA",
+      "category": "廚房設備",
+      "products": [
+        "廚房設備"
+      ],
+      "status": "open",
+      "deadline": "2026-12-11+01:00",
+      "published_at": "2026-11-05",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": null,
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/768123-2026"
+      }
+    },
+    {
+      "id": "opp_ted_771270-2026",
+      "title": {
+        "en": "Spain – Furniture (incl. office furniture), furnishings, domestic appliances (excl. lighting) and cleaning products – Suministro de mobiliario de oficina para el Cabildo Insular de Tenerife, Entes del Sector Público Insular (Organismo Autónomo Consejo Insular de Aguas y Organismo Autónomo de Museos y Centros) y los Ayuntamientos de El Rosario, Arafo, Fasnia, Garachico, La Victoria de Acentejo, Vilaflor, Los Silos, Güímar, Icod de los Vinos, Tacoronte, Puerto de la Cruz y Los Realejos.",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_15fb13ef18",
+      "country": "ESP",
+      "category": "其他",
+      "products": [],
+      "status": "open",
+      "deadline": null,
+      "published_at": "2026-11-05",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": {
+        "amount": 20193085.07,
+        "currency": "EUR"
+      },
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/771270-2026"
+      }
+    },
+    {
+      "id": "opp_ted_774962-2026",
+      "title": {
+        "en": "Spain – Plumbing materials – Suministro de materiales para instalaciones de fontanería, saneamiento y equipamiento de cocina, destinados a la reparación y mantenimiento de las viviendas, locales y edificios titularidad de la Agencia de Vivienda Social.",
+        "fr": null,
+        "zh": null
+      },
+      "buyer_id": "buy_13715d81f8",
+      "country": "ESP",
+      "category": "衛浴",
+      "products": [
+        "衛浴",
+        "衛浴"
+      ],
+      "status": "open",
+      "deadline": "2026-12-09+01:00",
+      "published_at": "2026-11-06",
+      "collected_at": "2026-12-24T09:23:35.447182+00:00",
+      "credibility": "A",
+      "value": {
+        "amount": 344901.45,
+        "currency": "EUR"
+      },
+      "quantity": null,
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/774962-2026"
+      }
+    }
+  ],
+  "note": "Sample built from live TED EU public procurement data; unknown fields are null."
+}

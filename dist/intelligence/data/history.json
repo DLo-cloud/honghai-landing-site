@@ -1,0 +1,313 @@
+{
+  "generated_at": "2026-12-24T09:23:35.447182+00:00",
+  "count": 18,
+  "items": [
+    {
+      "id": "hist_8978e63330",
+      "buyer_id": "buy_5ab392996b",
+      "supplier_id": "sup_5d272aa5cb",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-07",
+      "value": {
+        "amount": 8884782,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/6289-2026"
+      }
+    },
+    {
+      "id": "hist_66f82439e0",
+      "buyer_id": "buy_5ab392996b",
+      "supplier_id": "sup_3862f1f766",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-07",
+      "value": {
+        "amount": 8884782,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/6289-2026"
+      }
+    },
+    {
+      "id": "hist_ff459fdd50",
+      "buyer_id": "buy_5ab392996b",
+      "supplier_id": "sup_452c8cde83",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-07",
+      "value": {
+        "amount": 8884782,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/6289-2026"
+      }
+    },
+    {
+      "id": "hist_641a6c178e",
+      "buyer_id": "buy_cf35ab3e19",
+      "supplier_id": "sup_d6e6cba23c",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-08",
+      "value": {
+        "amount": 2400000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/9366-2026"
+      }
+    },
+    {
+      "id": "hist_641a6c178e",
+      "buyer_id": "buy_cf35ab3e19",
+      "supplier_id": "sup_d6e6cba23c",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-08",
+      "value": {
+        "amount": 2400000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/9366-2026"
+      }
+    },
+    {
+      "id": "hist_6820a5323f",
+      "buyer_id": "buy_c696daaed1",
+      "supplier_id": "sup_d4c0a3ae20",
+      "category": "廚房設備",
+      "country": "PRT",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 744349.04,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/15344-2026"
+      }
+    },
+    {
+      "id": "hist_6820a5323f",
+      "buyer_id": "buy_c696daaed1",
+      "supplier_id": "sup_d4c0a3ae20",
+      "category": "廚房設備",
+      "country": "PRT",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 744349.04,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/15344-2026"
+      }
+    },
+    {
+      "id": "hist_8bf6f1def5",
+      "buyer_id": "buy_96849e8dea",
+      "supplier_id": "sup_c8972c2e35",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 112993.32,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/17358-2026"
+      }
+    },
+    {
+      "id": "hist_8bf6f1def5",
+      "buyer_id": "buy_96849e8dea",
+      "supplier_id": "sup_c8972c2e35",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 112993.32,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/17358-2026"
+      }
+    },
+    {
+      "id": "hist_8bf6f1def5",
+      "buyer_id": "buy_96849e8dea",
+      "supplier_id": "sup_c8972c2e35",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 112993.32,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/17358-2026"
+      }
+    },
+    {
+      "id": "hist_703dd862a7",
+      "buyer_id": "buy_17847609ee",
+      "supplier_id": "sup_9f4890540b",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 3681045.68,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/18179-2026"
+      }
+    },
+    {
+      "id": "hist_bb76c65523",
+      "buyer_id": "buy_17847609ee",
+      "supplier_id": "sup_073a0c298f",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 3681045.68,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/18179-2026"
+      }
+    },
+    {
+      "id": "hist_267c846e29",
+      "buyer_id": "buy_17847609ee",
+      "supplier_id": "sup_f5fa971b81",
+      "category": "其他",
+      "country": "FRA",
+      "award_date": "2026-01-12",
+      "value": {
+        "amount": 3681045.68,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/18179-2026"
+      }
+    },
+    {
+      "id": "hist_aea9b1371e",
+      "buyer_id": "buy_fa9479cc46",
+      "supplier_id": "sup_bd762ddc02",
+      "category": "廚房設備",
+      "country": "FRA",
+      "award_date": "2026-01-13",
+      "value": {
+        "amount": 2000000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/21092-2026"
+      }
+    },
+    {
+      "id": "hist_aea9b1371e",
+      "buyer_id": "buy_fa9479cc46",
+      "supplier_id": "sup_bd762ddc02",
+      "category": "廚房設備",
+      "country": "FRA",
+      "award_date": "2026-01-13",
+      "value": {
+        "amount": 2000000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/21092-2026"
+      }
+    },
+    {
+      "id": "hist_5ea4049136",
+      "buyer_id": "buy_c19dd18da5",
+      "supplier_id": "sup_3ec4695940",
+      "category": "酒店布草",
+      "country": "FRA",
+      "award_date": "2026-01-14",
+      "value": {
+        "amount": 220000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/25020-2026"
+      }
+    },
+    {
+      "id": "hist_5ea4049136",
+      "buyer_id": "buy_c19dd18da5",
+      "supplier_id": "sup_3ec4695940",
+      "category": "酒店布草",
+      "country": "FRA",
+      "award_date": "2026-01-14",
+      "value": {
+        "amount": 220000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/25020-2026"
+      }
+    },
+    {
+      "id": "hist_5ea4049136",
+      "buyer_id": "buy_c19dd18da5",
+      "supplier_id": "sup_3ec4695940",
+      "category": "酒店布草",
+      "country": "FRA",
+      "award_date": "2026-01-14",
+      "value": {
+        "amount": 220000,
+        "currency": "EUR"
+      },
+      "credibility": "A",
+      "source": {
+        "name": "TED (EU Tenders Electronic Daily)",
+        "url": "https://ted.europa.eu/en/notice/25020-2026"
+      }
+    }
+  ],
+  "note": "Sample built from live TED EU public procurement data; unknown fields are null."
+}

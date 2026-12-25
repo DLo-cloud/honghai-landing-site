@@ -1,103 +1,151 @@
 {
-  "generated_at": "2026-12-24T09:23:35.447182+00:00",
-  "count": 11,
+  "generated_at": "2026-12-24T10:54:49.463787+00:00",
+  "count": 18,
   "items": [
     {
-      "id": "sup_5d272aa5cb",
-      "name": "BORDEAUX DEMOLITION SERVICE",
+      "id": "sup_4992f844c4",
+      "name": "SONEPAR DISTRIBUTION",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 1
     },
     {
-      "id": "sup_3862f1f766",
-      "name": "JSD ENTREPRISE",
+      "id": "sup_4bcd4b0ef2",
+      "name": "BFSA BALITRAND",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 1
     },
     {
-      "id": "sup_452c8cde83",
-      "name": "SECMA BATIMENT",
+      "id": "sup_3808b5bcf1",
+      "name": "DMBP DISPANO",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 1
     },
     {
-      "id": "sup_d6e6cba23c",
-      "name": "ON STAGE 31",
+      "id": "sup_9f199618c8",
+      "name": "YAKIN",
       "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 3
+    },
+    {
+      "id": "sup_8e575db7f4",
+      "name": "A.F. Steelcase S.A.",
+      "country": "ESP",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 2
     },
     {
-      "id": "sup_d4c0a3ae20",
-      "name": "EFEN-Hotelaria, S.A",
+      "id": "sup_210cf6047a",
+      "name": "ACTIU BERBEGAL Y FORMAS, S.A.",
+      "country": "ESP",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 2
+    },
+    {
+      "id": "sup_e6964ccdd3",
+      "name": "ANTONIO HERRAIZ, S. A.",
+      "country": "ESP",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 2
+    },
+    {
+      "id": "sup_3f346d2f7f",
+      "name": "MEO- SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A",
       "country": "PRT",
-      "categories": [
-        "廚房設備",
-        "廚房設備"
-      ],
+      "categories": [],
       "source": "TED (EU)",
-      "awards_count": 2
+      "awards_count": 3
     },
     {
-      "id": "sup_c8972c2e35",
-      "name": "PREMIERE PERFORMANCE INTERNATIONALE (PPI) SAS",
+      "id": "sup_2d0a10c6e5",
+      "name": "BMWT- Consultoria e Serviços Informático, lda",
+      "country": "PRT",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_2495543667",
+      "name": "Beltrão Coelho- Sistemas de Escritório, Lda",
+      "country": "PRT",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_5b1380e956",
+      "name": "ACT EVENT",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 3
     },
     {
-      "id": "sup_9f4890540b",
-      "name": "DTF - DESAMIANTAGE TERRITOIRE FRANCAIS",
+      "id": "sup_e624ec98a3",
+      "name": "PAGES TP SAS",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 1
     },
     {
-      "id": "sup_073a0c298f",
-      "name": "INVIVO",
+      "id": "sup_d827ba4381",
+      "name": "SAS SOCIETE MERIDIONALE DU BATIMENT - SMB",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 1
     },
     {
-      "id": "sup_f5fa971b81",
-      "name": "LABASTERE 83",
+      "id": "sup_76728e9588",
+      "name": "ASTEN SAS",
       "country": "FRA",
       "categories": [],
       "source": "TED (EU)",
       "awards_count": 1
     },
     {
-      "id": "sup_bd762ddc02",
-      "name": "ETABLISSEMENT ROUSSEL LOT 1 ET 2",
+      "id": "sup_661844600a",
+      "name": "DENIS PAPIN COLLECTIVITES",
       "country": "FRA",
-      "categories": [
-        "廚房設備",
-        "廚房設備"
-      ],
+      "categories": [],
       "source": "TED (EU)",
-      "awards_count": 2
+      "awards_count": 1
     },
     {
-      "id": "sup_3ec4695940",
-      "name": "DIFRAMED",
+      "id": "sup_b0787b5433",
+      "name": "Gpt DPC - CIMM - DELAGRAVE",
       "country": "FRA",
-      "categories": [
-        "酒店布草"
-      ],
+      "categories": [],
       "source": "TED (EU)",
-      "awards_count": 3
+      "awards_count": 1
+    },
+    {
+      "id": "sup_1914a111f7",
+      "name": "LAFA COLLECTIVITES",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
+    },
+    {
+      "id": "sup_607455c62b",
+      "name": "MANUGRAPH",
+      "country": "FRA",
+      "categories": [],
+      "source": "TED (EU)",
+      "awards_count": 1
     }
   ],
-  "note": "Sample built from live TED EU public procurement data; unknown fields are null."
+  "note": "Real public data only (TED EU / UN Comtrade). Unknown fields are null; nothing fabricated."
 }

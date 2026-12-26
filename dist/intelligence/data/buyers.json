@@ -1,447 +1,617 @@
 {
-  "generated_at": "2026-12-24T10:54:49.463787+00:00",
-  "count": 44,
-  "items": [
-    {
-      "id": "buy_4ebf85762e",
-      "name": "LIGERIS",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_679727739c",
-      "name": "Subsecretaría-Conselleria de Justicia, Transparencia y Participación de la Generalitat Valenciana",
-      "country": "ESP",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_cdb12041a2",
-      "name": "Direção-Geral de Reinserção e Serviços Prisionais",
-      "country": "PRT",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_0472125151",
-      "name": "Gerencia Regional de Salud de Castilla y León",
-      "country": "ESP",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_a6b810c266",
-      "name": "Sia Habitat",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_a1ae523a3b",
-      "name": "Centre Hospitalier de Cayenne \"Andrée ROSEMON\"",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_be9402e5f9",
-      "name": "Ville d'ANNECY",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_fc606ca4eb",
-      "name": "Mairie de Calais",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_bbd1ca162f",
-      "name": "Union des Groupements d'Achats Publics",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_323816dd67",
-      "name": "Montpellier Méditerranée Métropole",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_28e3cc3351",
-      "name": "COMMUNE DE MOISSY-CRAMAYEL",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_7e902bf0b2",
-      "name": "Mairie de Herblay",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_f8e6ea3bf6",
-      "name": "Etablissement Français du Sang",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_30a6e3905c",
-      "name": "Conseil Départemental du Pas-de-Calais",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_f64d586587",
-      "name": "Ville de Douai",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_acb98b1789",
-      "name": "CACEM - Communauté d'Agglomération Centre Martinique",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_19f70529cf",
-      "name": "Eurométropole de Strasbourg",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_0f523462ea",
-      "name": "Ville de GENTILLY",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_cea35b54ad",
-      "name": "Ville de Quimper",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_17847609ee",
-      "name": "Mairie de Cannes",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_f781e5b441",
-      "name": "Junta de Gobierno del Ayuntamiento de Bétera",
-      "country": "ESP",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_11ccd1f59f",
-      "name": "Consejo de Administración de Fiestas de Santa Cruz de Tenerife Entidad Pública Empresarial Local y Medio Propio del Excmo. Ayuntamiento de Santa Cruz de Tenerife",
-      "country": "ESP",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_68ac414f15",
-      "name": "Ville de Toulouse",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_b9217d30c0",
-      "name": "Ville de Dax",
-      "country": "FRA",
-      "sector": "Materials",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_b4c3a592e8",
-      "name": "RTM - Régie des Transports Métropolitains",
-      "country": "FRA",
-      "sector": "Materials",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_2362d5e6dd",
-      "name": "SIVOM DE LA COMMUNAUTE DU BETHUNOIS",
-      "country": "FRA",
-      "sector": "Materials",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_cdfd2e7abf",
-      "name": "Gerencia de Limpiezas Costa de Calviá, S.A.",
-      "country": "ESP",
-      "sector": "Materials",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_491a8d433a",
-      "name": "La Régie Eau du Grand Lyon",
-      "country": "FRA",
-      "sector": "Materials",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_987a4b21e3",
-      "name": "Mairie de Vitry-Sur-Seine - Direction Architecture - 421",
-      "country": "FRA",
-      "sector": "Materials",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_d2fea629bf",
-      "name": "Subdirección General Económica de ASEPEYO. Mutua Colaboradora con la Seguridad Social. num. 151",
-      "country": "ESP",
-      "sector": "Cosmetic Ingredients",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_dee56f6fd8",
-      "name": "Ville de Mauguio",
-      "country": "FRA",
-      "sector": "Cosmetic Ingredients",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_b693ff424e",
-      "name": "Agencia Madrileña de Atención Social",
-      "country": "ESP",
-      "sector": "Cosmetic Ingredients",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_cf35ab3e19",
-      "name": "Toulouse Métropole",
-      "country": "FRA",
-      "sector": "Cosmetic Ingredients",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_2189918848",
-      "name": "EST ENSEMBLE",
-      "country": "FRA",
-      "sector": "Cosmetic Ingredients",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_9bbf8b9aeb",
-      "name": "Ville d'Antibes (06)",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_c28bd9fc03",
-      "name": "Colombes Habitat Public",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_db877c6e4b",
-      "name": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
-      "country": "ESP",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_9dbd3c7ac6",
-      "name": "Agrupamento de Escolas do Cerco, Porto",
-      "country": "PRT",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_bde8bf5aff",
-      "name": "Agrupamento de Escolas Pioneiros da Aviação Portuguesa",
-      "country": "PRT",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_e4e5448f58",
-      "name": "INTERPROFESSION DES AOC COTES RHONE",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_b8411c917f",
-      "name": "Inserm DR Occitanie Méditerranée",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_c7a5d45dff",
-      "name": "Conseil Départemental de la Gironde",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_adc27450be",
-      "name": "Département du Var",
-      "country": "FRA",
-      "sector": "Hospitality",
-      "type": "public",
-      "source": "TED (EU)",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "buy_b54e34d4d4",
-      "name": "Vietnam — national import statistics (aggregate, not a single buyer)",
-      "country": "VNM",
-      "sector": "Materials",
-      "type": "aggregate",
-      "source": "UN Comtrade",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24"
-    }
-  ],
-  "note": "Real public data only (TED EU / UN Comtrade). Unknown fields are null; nothing fabricated."
+ "generated_at": "2026-12-25T07:12:56.024435+00:00",
+ "count": 61,
+ "items": [
+  {
+   "id": "buy_d256821322",
+   "name": "Agencia Pública Andaluza de Educación",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_911e3c1ab1",
+   "name": "Agrupamento de Escolas Fernão do Pó, Bombarral",
+   "country": "PRT",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_c443b5054f",
+   "name": "Ayuntamiento de Reus",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_b780330a74",
+   "name": "CEA Grenoble",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_cec3b69ae3",
+   "name": "CONSORCI CORPORACIÓ SANITÀRIA PARC TAULI",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_f2613d14aa",
+   "name": "Centre Communal d'Action Sociale (CCAS) de Toulouse",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_edcef8bd10",
+   "name": "Communauté Urbaine de Dunkerque",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_c064ae9072",
+   "name": "Commune d'Aurillac",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_3d2818fce0",
+   "name": "Commune de Nanterre",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_f2e6547a7b",
+   "name": "Commune de Saint-Médard-en-Jalles",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_1a96391a86",
+   "name": "Commune de Viriat",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_7c390011d4",
+   "name": "Conseil Départemental des Landes",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_cc72e76d77",
+   "name": "Conseil Régional de la Réunion",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_09448ce6d6",
+   "name": "Consejería de Educación",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_289ae67b95",
+   "name": "Consellería del Medio Rural",
+   "country": "ESP",
+   "sector": "Materials",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_1bef51e71d",
+   "name": "Consorci Corporació Sanitària Parc Taulí de Sabadell",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_0b257e32a7",
+   "name": "Consorcio de Recursos Sociosanitarios y Asistenciales de las Illes Balears",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_f1a4add9b9",
+   "name": "Coopetape - Cooperativa de Ensino, C. R. L.",
+   "country": "PRT",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_bbfa7bc8d7",
+   "name": "DSAF - SPM",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_ce272a46e0",
+   "name": "Dirección General de Recursos Económicos del Servicio Canario de la Salud",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_b7159a4d35",
+   "name": "Director Gerente de FREMAP",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_aee2c8e72a",
+   "name": "Département de L'Indre",
+   "country": "FRA",
+   "sector": "Materials",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_dd5d8fed8b",
+   "name": "Département de l'Eure",
+   "country": "FRA",
+   "sector": "Materials",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_ffd2f8ca82",
+   "name": "Département de l'Isère",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_3027a85f83",
+   "name": "Département de l'Oise",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_7f19be0430",
+   "name": "Département de la Loire",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_39eeba8059",
+   "name": "EPSM Lille Métropole",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_c3c11c0110",
+   "name": "ESSONNE HABITAT",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_30085c289e",
+   "name": "FONDATION PERE FAVRON",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_4a945e8e6e",
+   "name": "GRAND POITIERS CENTRALE D'ACHATS",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_3b900b854d",
+   "name": "GROUPE HOSPITALIER DE LA ROCHELLE-RE-AUNIS",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_cbfbe915df",
+   "name": "HOPITAL NORD FRANCHE-COMTE",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_944407874b",
+   "name": "IDEFHI",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_2da189bc52",
+   "name": "INESAAE - L'Institut Agro",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_2ea666d73a",
+   "name": "Institut National Audiovisuel - INA",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_7288584a88",
+   "name": "Jefatura de la Sección de Asuntos Económicos de la Unidad Militar de Emergencias",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_a1646d28d5",
+   "name": "LAVAL AGGLOMERATION",
+   "country": "FRA",
+   "sector": "Materials",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_086f6b1ce1",
+   "name": "Lycee Des Metiers Pablo Neruda",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_9a507dfb51",
+   "name": "Mairie de Bagneux",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_dcd1f9e957",
+   "name": "Mairie de Cannes",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_31f8d2fbb4",
+   "name": "Mairie de Coueron",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_2dbed176ef",
+   "name": "Mancomunitat DeltaGestió",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_d12b422ac2",
+   "name": "Monnaie de Paris",
+   "country": "FRA",
+   "sector": "Materials",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_af4b279956",
+   "name": "Presidencia de la Fundación de la Comunidad Valenciana del Patrimonio Industrial de Sagunto",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_11aeb83a22",
+   "name": "SERVICIO MADRILEÑO DE SALUD-HOSPITAL UNIVERSITARIO 12 DE OCTUBRE",
+   "country": "ESP",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_25c78c5135",
+   "name": "Tecnologías y Servicios Agrarios S.A.,S.M.E., M.P., (TRAGSATEC)",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_7feb88ed40",
+   "name": "Toulouse Métropole",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_274b45c698",
+   "name": "Unidade Local de Saúde do Estuário do Tejo, EPE",
+   "country": "PRT",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_bd11766f77",
+   "name": "Université de Caen Normandie",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_fcccff6104",
+   "name": "VILLE DE CONCARNEAU",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_cd84305247",
+   "name": "VILLE DE SAINT NAZAIRE",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_4a9665c0c6",
+   "name": "Vietnam — national import statistics (aggregate, not a single buyer)",
+   "country": "VNM",
+   "sector": "Materials",
+   "type": "aggregate",
+   "source": "UN Comtrade",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_e36bedaa48",
+   "name": "Ville Belfort",
+   "country": "FRA",
+   "sector": "Materials",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_3249dda36b",
+   "name": "Ville Vannes",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_e4d3b8a010",
+   "name": "Ville d'Antibes (06)",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_caf4dc433c",
+   "name": "Ville de Bagneux",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_7816ff66a8",
+   "name": "Ville de CAMBRAI",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_e4fff49b72",
+   "name": "Ville de Dijon",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_c17193e9aa",
+   "name": "Ville de Neuilly-sur-Seine",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_b7cd6e0cb5",
+   "name": "Ville de Valence",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  },
+  {
+   "id": "buy_3530fcb746",
+   "name": "Ville du Mans",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25"
+  }
+ ],
+ "note": "Real public data only (TED EU / UN Comtrade). Unknown fields are null; nothing fabricated."
 }

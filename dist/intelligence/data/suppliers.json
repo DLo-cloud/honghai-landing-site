@@ -1,151 +1,215 @@
 {
-  "generated_at": "2026-12-24T10:54:49.463787+00:00",
-  "count": 18,
-  "items": [
-    {
-      "id": "sup_4992f844c4",
-      "name": "SONEPAR DISTRIBUTION",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_4bcd4b0ef2",
-      "name": "BFSA BALITRAND",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_3808b5bcf1",
-      "name": "DMBP DISPANO",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_9f199618c8",
-      "name": "YAKIN",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 3
-    },
-    {
-      "id": "sup_8e575db7f4",
-      "name": "A.F. Steelcase S.A.",
-      "country": "ESP",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 2
-    },
-    {
-      "id": "sup_210cf6047a",
-      "name": "ACTIU BERBEGAL Y FORMAS, S.A.",
-      "country": "ESP",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 2
-    },
-    {
-      "id": "sup_e6964ccdd3",
-      "name": "ANTONIO HERRAIZ, S. A.",
-      "country": "ESP",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 2
-    },
-    {
-      "id": "sup_3f346d2f7f",
-      "name": "MEO- SERVIÇOS DE COMUNICAÇÕES E MULTIMÉDIA, S.A",
-      "country": "PRT",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 3
-    },
-    {
-      "id": "sup_2d0a10c6e5",
-      "name": "BMWT- Consultoria e Serviços Informático, lda",
-      "country": "PRT",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_2495543667",
-      "name": "Beltrão Coelho- Sistemas de Escritório, Lda",
-      "country": "PRT",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_5b1380e956",
-      "name": "ACT EVENT",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 3
-    },
-    {
-      "id": "sup_e624ec98a3",
-      "name": "PAGES TP SAS",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_d827ba4381",
-      "name": "SAS SOCIETE MERIDIONALE DU BATIMENT - SMB",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_76728e9588",
-      "name": "ASTEN SAS",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_661844600a",
-      "name": "DENIS PAPIN COLLECTIVITES",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_b0787b5433",
-      "name": "Gpt DPC - CIMM - DELAGRAVE",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_1914a111f7",
-      "name": "LAFA COLLECTIVITES",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    },
-    {
-      "id": "sup_607455c62b",
-      "name": "MANUGRAPH",
-      "country": "FRA",
-      "categories": [],
-      "source": "TED (EU)",
-      "awards_count": 1
-    }
-  ],
-  "note": "Real public data only (TED EU / UN Comtrade). Unknown fields are null; nothing fabricated."
+ "generated_at": "2026-12-25T07:12:56.024435+00:00",
+ "count": 26,
+ "items": [
+  {
+   "id": "sup_61276e2a67",
+   "name": "RORE",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_e4e59d1d9b",
+   "name": "CIENFUEGOS Y CANELI EQUIPAMIENO 2016, S.L.",
+   "country": "ESP",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_1742f74ea4",
+   "name": "DVTECH",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_a03eb6397f",
+   "name": "BIG BANG",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_f5b1698303",
+   "name": "MAJUSCULE DIRECT",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_381e78ca27",
+   "name": "ETABLISSEMENT ROUSSEL LOT 1 ET 2",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_e9e2efdf0e",
+   "name": "Reinadecorazones Cultura de Proyectos S.L.",
+   "country": "ESP",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_fe187b1b12",
+   "name": "LIBRAIRIE-PAPETERIE BOURHIS MAJUSCULE",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_18c26a877e",
+   "name": "EFEN-Hotelaria, S.A",
+   "country": "PRT",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_f13b69ee46",
+   "name": "SOLUTIA INNOVAWORD TECHNOLOGIES, S.L.",
+   "country": "ESP",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_0b4ed06238",
+   "name": "GOUJON BUREAU",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_3565cf537d",
+   "name": "PROMUSEUM",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_90c26ff622",
+   "name": "PREMIERE PERFORMANCE INTERNATIONALE (PPI) SAS",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_a6677818b2",
+   "name": "KIMER ESTANTERIAS SL",
+   "country": "ESP",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_896a062c44",
+   "name": "DTF - DESAMIANTAGE TERRITOIRE FRANCAIS",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_0938bdf58f",
+   "name": "Sogenave, SA – Sociedade Geral de Abastecimentos à Navegação e Indústria Hoteleira, SA",
+   "country": "PRT",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_884425d23b",
+   "name": "PAPETERIE DESPESSE",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_d18435e2fb",
+   "name": "DOULUX",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_0e9def319c",
+   "name": "eurl mlc",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_5c92c6386b",
+   "name": "WASABI PRODUCCIONS, SL",
+   "country": "ESP",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_c632fcb2d0",
+   "name": "SA ARTE FRANCE DEVELOPPEMENT",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_a271916c2d",
+   "name": "Papeterie Pichon",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_037c147f71",
+   "name": "Gama Healthcare Europe, S.L.",
+   "country": "ESP",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_a82dc3ec85",
+   "name": "Rexel",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_bc40692e15",
+   "name": "ON STAGE 31",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  },
+  {
+   "id": "sup_cf5841ba2a",
+   "name": "AIN BUREAU CLASS",
+   "country": "FRA",
+   "categories": [],
+   "source": "TED (EU)",
+   "awards_count": 1
+  }
+ ],
+ "note": "Real public data only (TED EU / UN Comtrade). Unknown fields are null; nothing fabricated."
 }
